@@ -66,5 +66,5 @@
     "explorer.fileNesting.patterns": {
         "*.sln": "*.csproj"
     },
-    "dotnet.defaultSolution": "3.3. Programación de mecánicas y físicas.sln"
+    "dotnet.defaultSolution": "3.4. Configuración de la cámara videojuego en 2D.sln"
 }
