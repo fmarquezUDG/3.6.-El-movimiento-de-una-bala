@@ -128,6 +128,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 74904c293cdc66143ad47beb767f85d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  Sound: {fileID: 8300000, guid: 14e909c798567cd438ef4cf8cf4f5e86, type: 3}
   Speed: 2
 --- !u!50 &6839213537231647774
 Rigidbody2D:
@@ -186,7 +187,7 @@ CircleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0

@@ -66,5 +66,5 @@
     "explorer.fileNesting.patterns": {
         "*.sln": "*.csproj"
     },
-    "dotnet.defaultSolution": "3.2. Los prefabs.sln"
+    "dotnet.defaultSolution": "3.3. Programación de mecánicas y físicas.sln"
 }
