@@ -7,7 +7,7 @@ public class BulletScript : MonoBehaviour
     public float Speed;
     private Rigidbody2D Rigidbody2D;
 
-    private Vector3 Direction;
+    private Vector2 Direction;
 
     void Start()
     {
@@ -19,7 +19,7 @@ public class BulletScript : MonoBehaviour
         Rigidbody2D.velocity = Direction * Speed;
     }
 
-    public void SetDirection(Vector3 direction)
+    public void SetDirection(Vector2 direction)
     {
         Direction = direction;
     }
